@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Boutique Mobile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h1>Boutique Mobile</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="menu">
+        <a href="index.html">Accueil</a>
+        <a href="Téléphones.html">Téléphones</a>
+        <a href="Panier.html">Panier</a>
+        <a href="Contact.html">Contact</a>
+        <a href="Promotion.html">Promotion</a>
+    </nav>
+     <div class="search-bar">
+  <input type="text" placeholder="Rechercher...">
+  <button>🔍</button>
+  
+</div>
+</header>
+<p>Bienvenue chez TBO votre partenaire de confiance pour vos achats des Téléphones de meilleurs qualités que vous ne trouverais nul part.</p>
+
+<!-- PRODUITS -->
+<section class="products">
+
+    <div class="product">
+        <img src="images/phone1.jpg">
+        <h2>Samsung Galaxy A14</h2>
+        <p>250 $</p>
+        <button onclick="ajouterPanier('Samsung Galaxy A14',250)">Ajouter</button>
+    </div>
+
+    <div class="product">
+        <img src="images/phone2.jpg">
+        <h2>iPhone 11</h2>
+        <p>450 $</p>
+        <button onclick="ajouterPanier('iPhone 11',450)">Ajouter</button>
+    </div>
+
+    <div class="product">
+        <img src="images/1768997341787.jpg">
+        <h2>Tecno Spark 10</h2>
+        <p>180 $</p>
+        <button onclick="ajouterPanier('Tecno Spark 10',180)">Ajouter</button>
+    </div>
+
+     <div class="product">
+        <img src="images/phone1.jpg">
+        <h2>Samsung Galaxy A14</h2>
+        <p>250 $</p>
+        <button onclick="ajouterPanier('Samsung Galaxy A14',250)">Ajouter</button>
+    </div>
+
+<div class="product">
+        <img src="images/phone2.jpg">
+        <h2>iPhone 11</h2>
+        <p>450 $</p>
+        <button onclick="ajouterPanier('iPhone 11',450)">Ajouter</button>
+    </div>
+</section>
+<!-- PRODUITS -->
+<section class="products">
+
+    <div class="product">
+        <img src="images/phone1.jpg">
+        <h2>Samsung Galaxy A14</h2>
+        <p>250 $</p>
+        <button onclick="ajouterPanier('Samsung Galaxy A14',250)">Ajouter</button>
+    </div>
+
+    <div class="product">
+        <img src="images/phone2.jpg">
+        <h2>iPhone 11</h2>
+        <p>450 $</p>
+        <button onclick="ajouterPanier('iPhone 11',450)">Ajouter</button>
+    </div>
+
+    <div class="product">
+        <img src="images/1768997503800.jpg">
+        <h2>Tecno Spark 10</h2>
+        <p>180 $</p>
+        <button onclick="ajouterPanier('Tecno Spark 10',180)">Ajouter</button>
+    </div>
+
+     <div class="product">
+        <img src="images/Tecno-Spark-10-600x400.jpg">
+        <h2>Tecno-Spark-10</h2>
+        <p>150 $</p>
+        <button onclick="ajouterPanier('Samsung Galaxy A14',250)">Ajouter</button>
+    </div>
+    
+<div class="product">
+        <img src="images/49939-tecno-pop-7-pro-8.jpg">
+        <h2>tecno-pop-7-pro</h2>
+        <p>100 $</p>
+        <button onclick="ajouterPanier('iPhone 11',450)">Ajouter</button>
+    </div>
+</section>
+
+<!-- PANIER -->
+<section class="panier" id="panier">
+    <h2>🛒 Panier</h2>
+    <ul id="liste-panier"></ul>
+    <p>Total : <span id="total">0</span> $</p>
+
+    <button class="payer" onclick="payer()">Payer maintenant</button>
+
+    <ul id="liste-panier"> </ul>
+    <p id="total"></p>
+    <button onclick="viderPanier()">vider le Panier </button>
+</section>
+
+<footer>
+  <p>(c) 2026 Boutique Mobile – Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

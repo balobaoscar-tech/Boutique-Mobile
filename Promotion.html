@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Boutique Mobile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h1>Boutique Mobile</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="menu">
+        <a href="index.html">Accueil</a>
+        <a href="Téléphones.html">Téléphones</a>
+        <a href="Panier.html">Panier</a>
+        <a href="Contact.html">Contact</a>
+        <a href="Promotion.html">Promotion</a>
+    </nav>
+     <div class="search-bar">
+  <input type="text" placeholder="Rechercher...">
+  <button>🔍</button>
+</div>
+</header>
+
+<div class="content">
+<p>Bienvenue chez TBO votre partenaire de confiance pour vos achats des Téléphones de meilleurs qualités que vous ne trouverez nul part.</p>
+</div>
+
+<!-- PRODUITS -->
+<section class="products">
+
+    <div class="product">
+        <img src="images/phone8.jpg">
+        <h2>Samsung Galaxy A14</h2>
+        <p class="old-price">250 $</p>
+      <p class="new-price">225 $</p>
+      <span class="promo-badge">-10%</span>
+      <button onclick="ajouterPanier('Samsung Galaxy A14',225)">Ajouter</button>
+    </div>
+
+    <div class="product">
+        <img src="images/phone2.jpg">
+        <h2>iPhone 11</h2>
+<p class="old-price">450 $</p>
+      <p class="new-price">400 $</p>
+      <span class="promo-badge">-10%</span>
+      <button onclick="ajouterPanier('iPhone 11',400)">Ajouter</button>
+    </div>
+
+    <div class="product">
+        <img src="images/phone (2).jpg">
+        <h2>Pixel 8 Pro</h2>
+<p class="old-price">150 $</p>
+      <p class="new-price">120 $</p>
+      <span class="promo-badge">-10%</span>
+      <button onclick="ajouterPanier('iPhone 11',120)">Ajouter</button>
+    </div>
+
+    <div class="product">
+        <img src="images/phone (8).jpg">
+        <h2>Infinix Hot 50</h2>
+              <p class="old-price">200 $</p>
+      <p class="new-price">180 $</p>
+      <span class="promo-badge">-10%</span>
+      <button onclick="ajouterPanier('Infinix Hot 50',180)">Ajouter</button>
+    </div>
+
+   <div class="product">
+        <img src="images/phone (6).jpg">
+        <h2>Techno Spark</h2>
+<p class="old-price">220 $</p>
+      <p class="new-price">180 $</p>
+      <span class="promo-badge">-10%</span>
+      <button onclick="ajouterPanier('Infinix Hot 50',180)">Ajouter</button>
+    </div>
+</section>
+ 
+ <!-- PANIER -->
+<section class="panier" id="panier">
+    <h2>🛒 Panier</h2>
+    <ul id="liste-panier"></ul>
+    <p>Total : <span id="total">0</span> $</p>
+
+    <button class="payer" onclick="payer()">Payer maintenant</button>
+
+    <ul id="liste-panier"> </ul>
+    <p id="total"></p>
+    <button onclick="viderPanier()">vider le Panier </button>
+</section>
+
+<div class="countdown-box">
+    <h2> Promotion se termine dans:</h2>
+</div>
+
+    <div id="countdown">
+      <span id="day">00</span> j 
+      <span id="hours">00</span> h 
+      <span id="minutes">00</span> m 
+      <span id="seconds">00</span> s 
+    </div>
+
+<div id="promo-alert" class="promo-alert"> Dépêchez-vous! La promotion se termine bientôt</div>
+<p id="Promotion">Profitez vite des promotions limitées !</p>
+</div>
+
+<footer>
+  <p>(c) 2026 Boutique Mobile – Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
